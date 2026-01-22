@@ -1,0 +1,51 @@
+Heavy-Operations-UI-Industry-System-EI-ESS
+BOM 17
+
+A. Energy Storage System AC
+1. NMOS x2
+2. Solar_Cell
+3. D_Capacitance
+4. CAV24C256
+5. NCS211R x3
+6. D_Schottky_Filled x8
+7. GND
+8. D_Filled
+9. NCP81599
+10. NCP189
+11. NCP51752
+12. FAN65008B
+13. NCV47823
+14. D_Zener
+15. NL17SZ14
+16. CAT9532
+17. FXL2T245
+18. SD103ATW
+19. NCV308
+20. IR2135
+21. Wuerth_760871131
+
+B. Energy Storage System DC
+1. NMOS x2
+2. Solar_Cell
+3. D_Capacitance
+4. CAV24C256
+5. NCS211R x3
+6. D_Schottky_Filled x8
+7. GND
+8. D_Filled
+9. NCP81599
+10. NCP189
+11. NCP51752
+12. FAN65008B
+13. NCV47823
+14. D_Zener
+15. NL17SZ14
+16. CAT9532
+17. FXL2T245
+18. SD103ATW
+19. NCV308
+20. IR2135
+21. Wuerth_760871131
+
+Note:
+Components 2,3, 20 and 21 are added to make the project more unique
